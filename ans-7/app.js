@@ -1,0 +1,1 @@
+alert("Right Answer is option - d \nBody (after your page’s HTML)");
